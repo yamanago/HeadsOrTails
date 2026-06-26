@@ -8,7 +8,7 @@ int main(void){
   int tails_count = 0;
   
   printf("Who are you?\n");
-  scanf("%s", name);
+  scanf("%s", &name);
   printf("Hello , %s!\n", name);
 
   printf("Tossing a coin...\n");
