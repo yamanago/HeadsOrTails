@@ -27,8 +27,8 @@ int main(void){
 
   printf("Heads: %d, Tails: %d\n", heads_count, tails_count);
 
-  if(heads_count > tails_count) printf("You won\n");
-  else printf("You lost\n");
+  if(heads_count > tails_count) printf("%s won\n", name);
+  else printf("%s lost\n", name);
 
   return 0;
 }
