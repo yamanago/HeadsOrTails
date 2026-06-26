@@ -6,6 +6,10 @@ int main(void){
   srand((unsigned int)time(NULL));
   int heads_count = 0;
   int tails_count = 0;
+  
+  printf("Who are you?\n");
+  scanf("%s", name);
+  printf("Hello , %s!\n", name);
 
   printf("Tossing a coin...\n");
 
